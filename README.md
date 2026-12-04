@@ -4,6 +4,7 @@ Modern, cross-platform MQTT 5.0 desktop client for macOS, Windows, and Linux.
 
 [![Website](https://img.shields.io/badge/Website-another.MQTT-00e599?style=flat&logo=googlechrome&logoColor=white)](https://jinkun1998.github.io/another.MQTT/)
 [![Latest Release](https://img.shields.io/github/v/release/jinkun1998/another.MQTT?color=2997ff)](https://github.com/jinkun1998/another.MQTT/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/jinkun1998/another.MQTT/total?color=30d158)](https://github.com/jinkun1998/another.MQTT/releases)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Website: **[https://jinkun1998.github.io/another.MQTT/](https://jinkun1998.github.io/another.MQTT/)**
